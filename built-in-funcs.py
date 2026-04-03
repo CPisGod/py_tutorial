@@ -136,3 +136,5 @@ print(list(zipped))  # [('Alice', 25), ('Bob', 30), ('Charlie', 35)]
 with open('example1', 'w') as f:
     f.write("Hello, World!\n")
     f.write("This is a test file.\n")
+
+# 컴프티헨션 하기
